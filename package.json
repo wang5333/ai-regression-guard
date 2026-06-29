@@ -1,0 +1,40 @@
+{
+  "name": "ai-regression-guard",
+  "version": "0.1.0",
+  "description": "Inspect changed files and repository signals to produce a regression-risk report.",
+  "type": "module",
+  "bin": {
+    "ai-regression-guard": "./bin/ai-regression-guard.js"
+  },
+  "scripts": {
+    "check": "node --check bin/ai-regression-guard.js && node --check src/cli.mjs && node --test tests/*.test.mjs",
+    "test": "npm run check"
+  },
+  "keywords": [
+    "ai-agent",
+    "codex",
+    "cursor",
+    "claude",
+    "mcp"
+  ],
+  "author": "wang5333",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wang5333/ai-regression-guard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wang5333/ai-regression-guard/issues"
+  },
+  "homepage": "https://github.com/wang5333/ai-regression-guard#readme",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ]
+}
